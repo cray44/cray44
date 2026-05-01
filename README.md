@@ -32,7 +32,9 @@ Came up through network engineering before moving into security. That foundation
 | Repo | What it is |
 |---|---|
 | [detection-notes](https://github.com/cray44/detection-notes) | Detection writeups in ADS format — hypothesis, data sources, blind spots, FP analysis |
-| *(more coming)* | |
+| [sigma-to-spl](https://github.com/cray44/sigma-to-spl) | Sigma → production SPL converter: field mapping, index routing, macro substitution, savedsearches.conf output |
+| [detection-validator](https://github.com/cray44/detection-validator) | Validates Sigma rules against paired JSON test samples — asserts malicious match, zero benign match, no Splunk required |
+| [spl-coverage-map](https://github.com/cray44/spl-coverage-map) | Generates ATT&CK Navigator coverage layers from Sigma rule directories or Markdown detection writeups |
 
 ---
 
