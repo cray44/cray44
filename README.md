@@ -36,6 +36,7 @@ Came up through network engineering before moving into security. That foundation
 | [detection-validator](https://github.com/cray44/detection-validator) | Validates Sigma rules against paired JSON test samples — asserts malicious match, zero benign match, no Splunk required |
 | [spl-coverage-map](https://github.com/cray44/spl-coverage-map) | Generates ATT&CK Navigator coverage layers from Sigma rule directories or Markdown detection writeups |
 | [detection-workbench](https://github.com/cray44/detection-workbench) | Detection lifecycle manager — tracks detections from idea to stable, wires into sigma-to-spl and detection-validator, Claude-assisted hypothesis generation and rule critique |
+| [detection-decision-records](https://github.com/cray44/detection-decision-records) | Governance layer for detection-as-code — versioned records for FP-tuning decisions, deployment status, and deprecation; exports Sigma Filters and SPL NOT clauses |
 
 ---
 
